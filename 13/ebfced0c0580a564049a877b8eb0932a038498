@@ -1,0 +1,19 @@
+skills/laws-of-simplicity/SKILL.md
+  s_20264b299278a9::t_89c188b35a438d 86-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.1",
+  "base_commit_sha": "13ebfced0c0580a564049a877b8eb0932a038498",
+  "prompts": {},
+  "sessions": {
+    "s_20264b299278a9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "af5d9e09-892f-46a9-b887-23732590955a",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Kenan Sharifli <kenansharifov400@gmail.com>"
+    }
+  }
+}
